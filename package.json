@@ -1,0 +1,15 @@
+{
+  "name": "telegram-backend",
+  "version": "1.0.0",
+  "description": "Backend para enviar datos a Telegram",
+  "type": "module",
+  "scripts": {
+    "dev": "node api/send.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
